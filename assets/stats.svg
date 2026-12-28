@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="110" viewBox="0 0 720 110" role="img">
+<title>Public GitHub activity · @irvinezhao</title>
+<defs>
+  <linearGradient id="panel" x2="1" y2="0.65">
+    <stop stop-color="#132a47"/><stop offset="1" stop-color="#101928"/>
+  </linearGradient>
+</defs>
+<rect width="720" height="110" rx="17" fill="url(#panel)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+<path d="M180 24v62M360 24v62M540 24v62" stroke="#36506b"/>
+<text x="90" y="56" fill="#80d9ff" font-size="36" font-weight="700">4,586</text>
+<text x="90" y="86" fill="#d5e3f6" font-size="18" font-weight="500">Commits</text>
+<text x="270" y="56" fill="#80d9ff" font-size="36" font-weight="700">42</text>
+<text x="270" y="86" fill="#d5e3f6" font-size="18" font-weight="500">PRs merged</text>
+<text x="450" y="56" fill="#80d9ff" font-size="36" font-weight="700">243</text>
+<text x="450" y="86" fill="#d5e3f6" font-size="18" font-weight="500">PRs reviewed</text>
+<text x="630" y="56" fill="#80d9ff" font-size="36" font-weight="700">313</text>
+<text x="630" y="86" fill="#d5e3f6" font-size="18" font-weight="500">Issues opened</text>
+</g>
+</svg>

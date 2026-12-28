@@ -1,65 +1,32 @@
-<div align="center">
+# Hi, I'm Irving Zhao 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1300&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Irving+Zhao;Software+Engineer+%E2%9C%95+PM;Building+auditable+AI-agent+pipelines" alt="Hi, I'm Irving Zhao" />
+**Software Engineer & Product Manager** · Shenzhen, China · 中文 / English
 
-</div>
+I build financial platforms and tools for the teams that deliver them. My work spans product requirements, software architecture, and hands-on engineering.
 
----
+## What I'm working on
 
-### 👋 About me
+I'm designing workflows for AI coding agents around one question. **When a requirement changes, how can a reviewer trace it to the code and tests that changed with it?**
 
-Software Engineer & Product Manager based in Shenzhen, working on fintech platform
-engineering and — these days — mostly on **LLM engineering**: turning "vibe coding"
-into disciplined, reviewable delivery pipelines.
+I use Python to connect requirements, implementation, and tests. Agents draft changes, automated checks record the results, and people decide what ships.
 
-- 🔭 **Now:** architect of [**vibe-coding-agents**](https://github.com/WeFi-NY/vibe-coding-agents) —
-  a family of 10+ agent pipelines (`/vibe-coding`, `/vibe-req`, `/vibe-trace`,
-  `/vibe-pm`, `/vibe-brain`, …) on one deterministic Python runtime spine with
-  mandatory human gates, shipped to 6 frontends (Claude Code, Codex, Cursor,
-  ZCode, OpenCode, Kimi Code) on macOS & Windows.
-- 🧭 **How I think about agents:** the runtime does the bookkeeping, agents do
-  the drafting, humans hold the gates — LLM judgment only where judgment is
-  actually needed, receipts for everything else.
-- 🏗️ Background: DevOps/tooling platforms (WeCube ecosystem), full-stack
-  development, and product management for enterprise delivery teams.
-- 🏭 A large share of my current contribution graph lives in enterprise
-  private repos — the public side shows my tools, experiments, and methodology.
-- 📮 中文 / English both welcome — happy to chat about agent pipelines,
-  AI-assisted delivery, or fintech platform engineering.
+## Selected work
 
-### 🧰 Toolbox
+- **[PM Dashboard](https://github.com/irvinezhao/pm-dashboard)** — A local-first dashboard that connects requirements to releases and shows who owns each deliverable.
+- **[EAS Bridge](https://github.com/KeaneYan/eas-bridge/pulls?q=is%3Apr+is%3Amerged+author%3Airvinezhao)** — I improved mail and calendar sync. One [deduplication fix](https://github.com/KeaneYan/eas-bridge/pull/3) keeps two distinct meetings separate even when their details match.
+- **[Kids Thinking Play · 小小思维岛](https://github.com/irvinezhao/kids-thinking-play)** — A mobile web app for children aged 2–5, with 450 interactive puzzles and spoken prompts. [Try it in Chinese](https://irvinezhao.github.io/kids-thinking-play/).
+- **[WeCMDB](https://github.com/WeBankPartners/we-cmdb/pulls?q=is%3Apr+is%3Amerged+author%3Airvinezhao)** — My earlier open-source contributions to WeBank’s configuration management platform, part of the WeCube ecosystem.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&openjdk=books&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white)
-![Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Tools I use
 
-### 📊 GitHub activity
+**Languages** · Python, TypeScript, Java, Go<br>
+**Infrastructure** · Kubernetes, Git, GitHub Actions<br>
+**AI development** · Claude Code, Codex
 
-<div align="center">
+## Public GitHub activity
 
-<a href="https://github.com/irvinezhao">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=irvinezhao&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="Irving's GitHub stats" />
-</a>
-&nbsp;
-<a href="https://github.com/irvinezhao">
-  <img height="150" src="https://streak-stats.demolab.com?user=irvinezhao&hide_border=true&date_format=%5bY.%2En.%2Ej%5d" alt="Irving's GitHub streak" />
-</a>
+![Public commits, merged pull requests, pull requests reviewed, and issues opened](assets/stats.svg)
 
-<br/>
+![Personal milestones for years on GitHub, external PRs merged, public repositories, and followers](assets/trophies.svg)
 
-<a href="https://github.com/irvinezhao">
-  <img src="https://github-profile-trophy.vercel.app/?username=irvinezhao&row=1&column=7&no-frame=true&no-bg=true&margin-w=6" alt="Irving's GitHub trophies" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-  <sub>“Deterministic where you can be. Human where you must be.”</sub>
-</div>
+> Automate what can be verified. Let AI handle ambiguity. Keep people accountable for decisions.

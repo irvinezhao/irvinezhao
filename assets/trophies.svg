@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="164" viewBox="0 0 720 164" role="img">
+<title>Personal milestones · @irvinezhao</title>
+<defs>
+  <linearGradient id="panel" x2="1" y2="0.65">
+    <stop stop-color="#132a47"/><stop offset="1" stop-color="#101928"/>
+  </linearGradient>
+</defs>
+<rect width="720" height="164" rx="17" fill="url(#panel)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif" text-anchor="middle">
+<g transform="translate(90 47)" fill="#ffcb66">
+  <circle r="38" opacity=".07"/>
+  <g fill="none" stroke="#ffcb66" stroke-width="3" stroke-linejoin="round">
+    <path d="M-16-14h-10q0 17 17 18M16-14h10q0 17-17 18M0 10v11M-12 25h24"/>
+  </g>
+  <path d="M-18-21H18L16-5Q15 8 0 13Q-15 8-16-5Z M-7 18h14l3 5h-20Z"/>
+  <path fill="#12243b" d="M0-16l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/>
+  <g opacity=".78">
+    <path id="leaf90" d="M-17 26q-9 2-14-7 10 0 14 7M-26 17q-9-1-11-11 9 4 11 11M-31 6q-9-6-6-15 7 7 6 15"/>
+    <use href="#leaf90" transform="scale(-1 1)"/>
+  </g>
+</g>
+<text x="90" y="116" fill="#ffcb66" font-size="29" font-weight="700">10</text>
+<text x="90" y="143" fill="#d5e3f6" font-size="18" font-weight="500">Years on GitHub</text>
+<g transform="translate(270 47)" fill="#65e0c9">
+  <circle r="38" opacity=".07"/>
+  <g fill="none" stroke="#65e0c9" stroke-width="3" stroke-linejoin="round">
+    <path d="M-16-14h-10q0 17 17 18M16-14h10q0 17-17 18M0 10v11M-12 25h24"/>
+  </g>
+  <path d="M-18-21H18L16-5Q15 8 0 13Q-15 8-16-5Z M-7 18h14l3 5h-20Z"/>
+  <path fill="#12243b" d="M-10-6l3-3 5 5 9-10 3 3-12 13Z"/>
+  <g opacity=".78">
+    <path id="leaf270" d="M-17 26q-9 2-14-7 10 0 14 7M-26 17q-9-1-11-11 9 4 11 11M-31 6q-9-6-6-15 7 7 6 15"/>
+    <use href="#leaf270" transform="scale(-1 1)"/>
+  </g>
+</g>
+<text x="270" y="116" fill="#65e0c9" font-size="29" font-weight="700">25</text>
+<text x="270" y="143" fill="#d5e3f6" font-size="18" font-weight="500">External PRs</text>
+<g transform="translate(450 47)" fill="#82bfff">
+  <circle r="38" opacity=".07"/>
+  <g fill="none" stroke="#82bfff" stroke-width="3" stroke-linejoin="round">
+    <path d="M-16-14h-10q0 17 17 18M16-14h10q0 17-17 18M0 10v11M-12 25h24"/>
+  </g>
+  <path d="M-18-21H18L16-5Q15 8 0 13Q-15 8-16-5Z M-7 18h14l3 5h-20Z"/>
+  <path fill="#12243b" d="M0-16l10 6v9L0 4l-10-5v-9Z"/>
+  <g opacity=".78">
+    <path id="leaf450" d="M-17 26q-9 2-14-7 10 0 14 7M-26 17q-9-1-11-11 9 4 11 11M-31 6q-9-6-6-15 7 7 6 15"/>
+    <use href="#leaf450" transform="scale(-1 1)"/>
+  </g>
+</g>
+<text x="450" y="116" fill="#82bfff" font-size="29" font-weight="700">24</text>
+<text x="450" y="143" fill="#d5e3f6" font-size="18" font-weight="500">Public repos</text>
+<g transform="translate(630 47)" fill="#c5a7ff">
+  <circle r="38" opacity=".07"/>
+  <g fill="none" stroke="#c5a7ff" stroke-width="3" stroke-linejoin="round">
+    <path d="M-16-14h-10q0 17 17 18M16-14h10q0 17-17 18M0 10v11M-12 25h24"/>
+  </g>
+  <path d="M-18-21H18L16-5Q15 8 0 13Q-15 8-16-5Z M-7 18h14l3 5h-20Z"/>
+  <path fill="#12243b" d="M0 2L-9-7C-13-14-4-18 0-12C4-18 13-14 9-7Z"/>
+  <g opacity=".78">
+    <path id="leaf630" d="M-17 26q-9 2-14-7 10 0 14 7M-26 17q-9-1-11-11 9 4 11 11M-31 6q-9-6-6-15 7 7 6 15"/>
+    <use href="#leaf630" transform="scale(-1 1)"/>
+  </g>
+</g>
+<text x="630" y="116" fill="#c5a7ff" font-size="29" font-weight="700">30</text>
+<text x="630" y="143" fill="#d5e3f6" font-size="18" font-weight="500">Followers</text>
+</g>
+</svg>
