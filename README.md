@@ -2,13 +2,17 @@
 
 **Software Engineer & Product Manager** · Shenzhen, China · 中文 / English
 
-I build financial platforms and tools for the teams that deliver them. My work spans product requirements, software architecture, and hands-on engineering.
+I build fintech platforms. My background spans product management for enterprise software teams, full-stack development, and DevOps tooling in the WeCube ecosystem.
+
+These days, I focus on **LLM engineering** — turning “vibe coding” into disciplined, reviewable delivery pipelines.
 
 ## What I'm working on
 
-I'm designing workflows for AI coding agents around one question. **When a requirement changes, how can a reviewer trace it to the code and tests that changed with it?**
+I'm the architect of **vibe-coding-agents**, a family of **10+ agent pipelines** built on a single deterministic Python runtime with mandatory human approvals.
 
-I use Python to connect requirements, implementation, and tests. Agents draft changes, automated checks record the results, and people decide what ships.
+The pipelines include `/vibe-coding`, `/vibe-req`, `/vibe-trace`, `/vibe-pm`, and `/vibe-brain`. They run in **six coding tools** on macOS and Windows — Claude Code, Codex, Cursor, ZCode, OpenCode, and Kimi Code.
+
+**How I think about agents** — The runtime does the bookkeeping, agents do the drafting, and humans hold the gates. I use LLMs only where judgment is needed and keep a verifiable record of each step.
 
 ## Selected work
 
@@ -29,4 +33,4 @@ I use Python to connect requirements, implementation, and tests. Agents draft ch
 
 ![Personal milestones for years on GitHub, external PRs merged, public repositories, and followers](assets/trophies.svg)
 
-> Automate what can be verified. Let AI handle ambiguity. Keep people accountable for decisions.
+> Deterministic where you can be. Human where you must be.
