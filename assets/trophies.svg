@@ -47,7 +47,7 @@
     <use href="#leaf450" transform="scale(-1 1)"/>
   </g>
 </g>
-<text x="450" y="116" fill="#82bfff" font-size="29" font-weight="700">24</text>
+<text x="450" y="116" fill="#82bfff" font-size="29" font-weight="700">25</text>
 <text x="450" y="143" fill="#d5e3f6" font-size="18" font-weight="500">Public repos</text>
 <g transform="translate(630 47)" fill="#c5a7ff">
   <circle r="38" opacity=".07"/>
